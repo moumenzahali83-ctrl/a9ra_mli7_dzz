@@ -1,0 +1,11 @@
+{
+  "name": "iqra-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static site with a Vercel serverless function that calls Gemini",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@google/genai": "^1.0.0"
+  }
+}
